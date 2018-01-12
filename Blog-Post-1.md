@@ -24,7 +24,7 @@ I too, am like a ghost. I am not officially registered in the course. I cannot c
 
 Text itself can be a body. That's why we call enough of it a "corpus", a body. It is also like a corpse. Words are like leaves that have fallen from a tree - they can be beautiful, but they are dead. Once they are spoken they no longer exist in that same way in the person that spoke them, because words inside a person are always transforming. Words, once written, are inert and dead. 
 
-But they are also alive. We continuously build upon them, ghost upon ghost upon ghost (words from a musical I once saw). This is what comments do. This is why I find annotations beautiful. As long as we keep commenting, as long as  we keep turning other people's ideas around in our heads, interacting and creating with ideas, we are building something new. 
+But they are also alive. We continuously build upon them, ghost upon ghost upon ghost (a refrain from a musical I once saw). This is what comments do. This is why I find annotations beautiful. As long as we keep commenting, as long as  we keep turning other people's ideas around in our heads, interacting and creating with ideas, we are building something new. 
 
 Or something like that, anyways. 
 
